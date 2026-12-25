@@ -1,6 +1,6 @@
 # Copart Salvage Vehicle Auction Dataset
 
-![Updated](https://img.shields.io/badge/updated-2026--12--24-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-3.7M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/copart)
+![Updated](https://img.shields.io/badge/updated-2026--12--25-brightgreen?style=flat-square)&nbsp;![Records](https://img.shields.io/badge/records-3.7M-blue?style=flat-square)&nbsp;[![Rebrowser](https://img.shields.io/badge/full%20dataset-rebrowser.net-orange?style=flat-square)](https://rebrowser.net/products/datasets/copart)
 
 Salvage vehicle auction listings with damage assessments, condition grades, title status, and yard locations from Copart's nationwide network.
 
@@ -21,7 +21,7 @@ Daily sample of Copart salvage auction lots with damage types, condition codes, 
 
 
 
-> **3,705,963** total records from 2025-11-16 to 2026-12-20, **up to 30,000** rows in this sample (0.81% of full dataset).
+> **3,739,233** total records from 2025-11-16 to 2026-12-20, **up to 30,000** rows in this sample (0.80% of full dataset).
 > Exported as one file per day, up to 1,000 rows each, last 30 days retained.
 
 ![Data Growth](auction-listings/chart-growth.svg)
@@ -105,16 +105,16 @@ Daily sample of Copart salvage auction lots with damage types, condition codes, 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| TOYOTA | 477,110 | `████░░░░░░░░░░░░░░░░` 18.4% |
-| FORD | 413,659 | `███░░░░░░░░░░░░░░░░░` 16.0% |
-| CHEVROLET | 363,351 | `███░░░░░░░░░░░░░░░░░` 14.0% |
-| HONDA | 345,849 | `███░░░░░░░░░░░░░░░░░` 13.3% |
-| NISSAN | 283,453 | `██░░░░░░░░░░░░░░░░░░` 10.9% |
-| HYUNDAI | 206,036 | `██░░░░░░░░░░░░░░░░░░` 8.0% |
-| KIA | 164,590 | `█░░░░░░░░░░░░░░░░░░░` 6.4% |
-| JEEP | 132,786 | `█░░░░░░░░░░░░░░░░░░░` 5.1% |
-| DODGE | 105,788 | `█░░░░░░░░░░░░░░░░░░░` 4.1% |
-| SUBARU | 98,293 | `█░░░░░░░░░░░░░░░░░░░` 3.8% |
+| TOYOTA | 481,631 | `████░░░░░░░░░░░░░░░░` 18.4% |
+| FORD | 417,082 | `███░░░░░░░░░░░░░░░░░` 16.0% |
+| CHEVROLET | 366,620 | `███░░░░░░░░░░░░░░░░░` 14.0% |
+| HONDA | 349,063 | `███░░░░░░░░░░░░░░░░░` 13.4% |
+| NISSAN | 286,089 | `██░░░░░░░░░░░░░░░░░░` 10.9% |
+| HYUNDAI | 207,844 | `██░░░░░░░░░░░░░░░░░░` 8.0% |
+| KIA | 166,060 | `█░░░░░░░░░░░░░░░░░░░` 6.4% |
+| JEEP | 133,951 | `█░░░░░░░░░░░░░░░░░░░` 5.1% |
+| DODGE | 106,621 | `█░░░░░░░░░░░░░░░░░░░` 4.1% |
+| SUBARU | 99,230 | `█░░░░░░░░░░░░░░░░░░░` 3.8% |
 
 </details>
 
@@ -125,16 +125,16 @@ Daily sample of Copart salvage auction lots with damage types, condition codes, 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| FRONT END | 1,919,588 | `███████████░░░░░░░░░` 54.4% |
-| REAR END | 555,250 | `███░░░░░░░░░░░░░░░░░` 15.7% |
-| SIDE | 481,916 | `███░░░░░░░░░░░░░░░░░` 13.7% |
-| MINOR DENT/SCRATCHES | 177,214 | `█░░░░░░░░░░░░░░░░░░░` 5.0% |
-| MECHANICAL | 106,004 | `█░░░░░░░░░░░░░░░░░░░` 3.0% |
-| NORMAL WEAR | 70,287 | `░░░░░░░░░░░░░░░░░░░░` 2.0% |
-| HAIL | 57,703 | `░░░░░░░░░░░░░░░░░░░░` 1.6% |
-| ALL OVER | 55,594 | `░░░░░░░░░░░░░░░░░░░░` 1.6% |
-| ROLLOVER | 52,601 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
-| WATER/FLOOD | 52,041 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
+| FRONT END | 1,937,546 | `███████████░░░░░░░░░` 54.4% |
+| REAR END | 560,291 | `███░░░░░░░░░░░░░░░░░` 15.7% |
+| SIDE | 486,517 | `███░░░░░░░░░░░░░░░░░` 13.7% |
+| MINOR DENT/SCRATCHES | 178,599 | `█░░░░░░░░░░░░░░░░░░░` 5.0% |
+| MECHANICAL | 106,608 | `█░░░░░░░░░░░░░░░░░░░` 3.0% |
+| NORMAL WEAR | 70,711 | `░░░░░░░░░░░░░░░░░░░░` 2.0% |
+| HAIL | 58,035 | `░░░░░░░░░░░░░░░░░░░░` 1.6% |
+| ALL OVER | 55,754 | `░░░░░░░░░░░░░░░░░░░░` 1.6% |
+| ROLLOVER | 53,105 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
+| WATER/FLOOD | 53,001 | `░░░░░░░░░░░░░░░░░░░░` 1.5% |
 
 </details>
 
@@ -145,16 +145,16 @@ Daily sample of Copart salvage auction lots with damage types, condition codes, 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| SC | 1,128,542 | `███████░░░░░░░░░░░░░` 34.0% |
-| ST | 900,874 | `█████░░░░░░░░░░░░░░░` 27.1% |
-| CT | 579,023 | `███░░░░░░░░░░░░░░░░░` 17.4% |
-| SV | 217,079 | `█░░░░░░░░░░░░░░░░░░░` 6.5% |
-| RB | 158,188 | `█░░░░░░░░░░░░░░░░░░░` 4.8% |
-| SM | 89,488 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
-| BS | 74,552 | `░░░░░░░░░░░░░░░░░░░░` 2.2% |
-| S1 | 62,579 | `░░░░░░░░░░░░░░░░░░░░` 1.9% |
-| RS | 58,659 | `░░░░░░░░░░░░░░░░░░░░` 1.8% |
-| CD | 53,031 | `░░░░░░░░░░░░░░░░░░░░` 1.6% |
+| SC | 1,139,309 | `███████░░░░░░░░░░░░░` 34.0% |
+| ST | 908,895 | `█████░░░░░░░░░░░░░░░` 27.1% |
+| CT | 583,621 | `███░░░░░░░░░░░░░░░░░` 17.4% |
+| SV | 218,544 | `█░░░░░░░░░░░░░░░░░░░` 6.5% |
+| RB | 159,451 | `█░░░░░░░░░░░░░░░░░░░` 4.8% |
+| SM | 90,617 | `█░░░░░░░░░░░░░░░░░░░` 2.7% |
+| BS | 75,279 | `░░░░░░░░░░░░░░░░░░░░` 2.2% |
+| S1 | 63,335 | `░░░░░░░░░░░░░░░░░░░░` 1.9% |
+| RS | 59,154 | `░░░░░░░░░░░░░░░░░░░░` 1.8% |
+| CD | 53,591 | `░░░░░░░░░░░░░░░░░░░░` 1.6% |
 
 </details>
 
@@ -165,16 +165,16 @@ Daily sample of Copart salvage auction lots with damage types, condition codes, 
 
 | Value | Count | Share |
 | --- | --- | --- |
-| CA | 358,468 | `████░░░░░░░░░░░░░░░░` 19.2% |
-| TX | 324,954 | `███░░░░░░░░░░░░░░░░░` 17.4% |
-| FL | 251,423 | `███░░░░░░░░░░░░░░░░░` 13.5% |
-| PA | 167,060 | `██░░░░░░░░░░░░░░░░░░` 9.0% |
-| IL | 162,163 | `██░░░░░░░░░░░░░░░░░░` 8.7% |
-| GA | 145,946 | `██░░░░░░░░░░░░░░░░░░` 7.8% |
-| NY | 133,159 | `█░░░░░░░░░░░░░░░░░░░` 7.1% |
-| MI | 113,764 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
-| NC | 108,030 | `█░░░░░░░░░░░░░░░░░░░` 5.8% |
-| TN | 99,866 | `█░░░░░░░░░░░░░░░░░░░` 5.4% |
+| CA | 362,116 | `████░░░░░░░░░░░░░░░░` 19.2% |
+| TX | 327,311 | `███░░░░░░░░░░░░░░░░░` 17.4% |
+| FL | 253,746 | `███░░░░░░░░░░░░░░░░░` 13.5% |
+| PA | 168,626 | `██░░░░░░░░░░░░░░░░░░` 9.0% |
+| IL | 163,438 | `██░░░░░░░░░░░░░░░░░░` 8.7% |
+| GA | 147,375 | `██░░░░░░░░░░░░░░░░░░` 7.8% |
+| NY | 134,737 | `█░░░░░░░░░░░░░░░░░░░` 7.2% |
+| MI | 114,802 | `█░░░░░░░░░░░░░░░░░░░` 6.1% |
+| NC | 109,154 | `█░░░░░░░░░░░░░░░░░░░` 5.8% |
+| TN | 100,729 | `█░░░░░░░░░░░░░░░░░░░` 5.4% |
 
 </details>
 
@@ -193,23 +193,23 @@ Rebrowser web viewer lets you filter, sort, and export any slice of this dataset
 ### Auction Listings
 
 
-[Listings with Bid Over $1,000](https://rebrowser.net/products/datasets/copart/auction-listings/views/listings-with-bid-over-1000) — 791,474 records
+[Listings with Bid Over $1,000](https://rebrowser.net/products/datasets/copart/auction-listings/views/listings-with-bid-over-1000) — 793,404 records
 
 ↳ `[{"field":"highBid","op":"gt","value":1000},{"sort":"highBid DESC"}]`
 
-[Salvage Title Auctions](https://rebrowser.net/products/datasets/copart/auction-listings/views/salvage-title-auctions) — 877,381 records
+[Salvage Title Auctions](https://rebrowser.net/products/datasets/copart/auction-listings/views/salvage-title-auctions) — 880,206 records
 
 ↳ `[{"field":"saleTitleType","op":"is","value":"ST"},{"sort":"saleDate ASC"}]`
 
-[Run and Drive Vehicles](https://rebrowser.net/products/datasets/copart/auction-listings/views/run-and-drive-vehicles) — 2,359,465 records
+[Run and Drive Vehicles](https://rebrowser.net/products/datasets/copart/auction-listings/views/run-and-drive-vehicles) — 2,368,348 records
 
 ↳ `[{"field":"lotCondCode","op":"is","value":"D"},{"sort":"estRetailValue DESC"}]`
 
-[Listings with Estimated Value Over $10,000](https://rebrowser.net/products/datasets/copart/auction-listings/views/listings-valued-over-10000) — 1,789,763 records
+[Listings with Estimated Value Over $10,000](https://rebrowser.net/products/datasets/copart/auction-listings/views/listings-valued-over-10000) — 1,797,125 records
 
 ↳ `[{"field":"estRetailValue","op":"gt","value":10000},{"sort":"estRetailValue DESC"}]`
 
-[Make-an-Offer Eligible Lots](https://rebrowser.net/products/datasets/copart/auction-listings/views/make-offer-eligible-lots) — 364,666 records
+[Make-an-Offer Eligible Lots](https://rebrowser.net/products/datasets/copart/auction-listings/views/make-offer-eligible-lots) — 366,093 records
 
 ↳ `[{"field":"makeOfferEligible","op":"isTrue"},{"sort":"_lastSeenAt DESC"}]`
 
